@@ -1,0 +1,19 @@
+{
+  "name": "github-pr-gchat-replier",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google-apps/chat": "^0.18.0",
+    "express": "^5.1.0",
+    "google-auth-library": "^10.1.0",
+    "open": "^10.1.2",
+    "server-destroy": "^1.0.1"
+  }
+}
